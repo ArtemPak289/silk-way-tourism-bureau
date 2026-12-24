@@ -1,0 +1,78 @@
+@use "./variables" as *;
+
+%card-surface {
+  background-color: $color-bg-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+}
+
+%panel-surface {
+  background-color: $color-bg-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $space-5;
+  box-shadow: $shadow-sm;
+}
+
+%btn-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: $radius-sm;
+  font-family: $font-sans;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+%input-base {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-sm;
+  background-color: $color-bg-surface;
+  color: $color-ink;
+  font-family: $font-sans;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px rgb(14 124 123 / 15%);
+  }
+}
+
+%badge-base {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: $radius-pill;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+%section-heading {
+  margin: 0 0 $space-2;
+  color: $color-ink;
+  font-family: $font-display;
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.2;
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Silk Way Tourism Bureau — Curated Silk Road excursions, events schedule, live seat booking, and personal tour calendar.">
+  <title>Silk Way Tourism Bureau — Excursions, Events &amp; Tour Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <!-- Stationary Top Block: Hero Image Slider + Main Navigation Menu -->
+    <header class="site-header" id="site-header">
+      <section class="hero-slider" id="hero-slider" aria-label="Featured Destinations Slider">
+        <div class="hero-slider__viewport" id="slider-track">
+          <div class="hero-slider__placeholder">Loading featured destinations...</div>
+        </div>
+        <button
+          type="button"
+          class="hero-slider__control hero-slider__control--prev"
+          id="slider-prev"
+          aria-label="Previous slide"
+        >&#10094;</button>
+        <button
+          type="button"
+          class="hero-slider__control hero-slider__control--next"
+          id="slider-next"
+          aria-label="Next slide"
+        >&#10095;</button>
+        <div class="hero-slider__dots" id="slider-dots" role="tablist" aria-label="Slide pagination"></div>
+      </section>
+
+      <div class="nav-bar">
+        <div class="nav-bar__brand">
+          <a href="#about" class="brand-logo" aria-label="Silk Way Tourism Bureau Home">
+            <span class="brand-logo__mark" aria-hidden="true">&#10022;</span>
+            <span class="brand-logo__text">
+              <strong class="brand-logo__title">Silk Way</strong>
+              <span class="brand-logo__subtitle">Tourism Bureau</span>
+            </span>
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="nav-bar__toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="nav-bar__toggle-line"></span>
+          <span class="nav-bar__toggle-line"></span>
+          <span class="nav-bar__toggle-line"></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <ul class="main-nav__list">
+            <li class="main-nav__item">
+              <a href="#about" class="main-nav__link" data-route="about">About Bureau</a>
+            </li>
+            <li class="main-nav__item main-nav__item--has-submenu">
+              <a
+                href="#tours"
+                class="main-nav__link main-nav__link--submenu-trigger"
+                data-route="tours"
+                aria-haspopup="true"
+                aria-expanded="false"
+                id="submenu-trigger"
+              >
+                Excursions &amp; Events
+                <span class="main-nav__caret" aria-hidden="true">&#9662;</span>
+              </a>
+              <ul class="main-nav__submenu" id="main-submenu" aria-label="Excursions and Events submenu">
+                <li class="main-nav__submenu-item">
+                  <a href="#tours" class="main-nav__submenu-link" data-route="tours">All Excursions &amp; Tours</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#schedule" class="main-nav__submenu-link" data-route="schedule">Upcoming Schedule</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#tours?category=cultural" class="main-nav__submenu-link" data-route="tours" data-category="cultural">Cultural Heritage</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#tours?category=nature" class="main-nav__submenu-link" data-route="tours" data-category="nature">Mountain &amp; Nature</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#tours?category=gastronomy" class="main-nav__submenu-link" data-route="tours" data-category="gastronomy">Gastronomy &amp; Bazaars</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#tours?category=events" class="main-nav__submenu-link" data-route="tours" data-category="events">Festivals &amp; Workshops</a>
+                </li>
+                <li class="main-nav__submenu-item">
+                  <a href="#tours?category=adventure" class="main-nav__submenu-link" data-route="tours" data-category="adventure">Desert &amp; Adventure</a>
+                </li>
+              </ul>
+            </li>
+            <li class="main-nav__item">
+              <a href="#calendar" class="main-nav__link" data-route="calendar">
+                My Calendar
+                <span class="main-nav__badge" id="nav-booking-count" aria-label="Registered tours count">0</span>
+              </a>
+            </li>
+            <li class="main-nav__item">
+              <a href="#gallery" class="main-nav__link" data-route="gallery">Gallery</a>
+            </li>
+            <li class="main-nav__item">
+              <a href="#contacts" class="main-nav__link" data-route="contacts">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+        <form class="global-search" id="global-search-form" role="search" aria-label="Search excursions and gallery">
+          <label for="global-search-input" class="visually-hidden">Search tours, events, or photos</label>
+          <input
+            type="search"
+            id="global-search-input"
+            class="global-search__input"
+            placeholder="Search tours, cities..."
+            autocomplete="off"
+          >
+          <button type="submit" class="global-search__btn" aria-label="Run search">Go</button>
+        </form>
+      </div>
+    </header>
+
+    <!-- Middle Workspace: Stationary Left Sidebar + Main Area (Stationary Breadcrumbs + Scrollable Content Block) -->
+    <div class="app-workspace">
+      <aside class="side-menu" id="side-menu" aria-label="Quick bureau navigation and booking summary">
+        <div class="side-menu__section">
+          <h2 class="side-menu__heading">Quick Explore</h2>
+          <ul class="side-menu__list">
+            <li class="side-menu__item">
+              <a href="#about" class="side-menu__link" data-side-route="about">Bureau Overview</a>
+            </li>
+            <li class="side-menu__item">
+              <a href="#tours" class="side-menu__link" data-side-route="tours">All Excursions (24)</a>
+            </li>
+            <li class="side-menu__item">
+              <a href="#schedule" class="side-menu__link" data-side-route="schedule">Live Schedule</a>
+            </li>
+            <li class="side-menu__item">
+              <a href="#calendar" class="side-menu__link" data-side-route="calendar">Registered Calendar</a>
+            </li>
+            <li class="side-menu__item">
+              <a href="#gallery" class="side-menu__link" data-side-route="gallery">300&times;300 Gallery</a>
+            </li>
+            <li class="side-menu__item">
+              <a href="#contacts" class="side-menu__link" data-side-route="contacts">Office Map &amp; Contacts</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="side-menu__section side-menu__summary" id="sidebar-booking-summary">
+          <h2 class="side-menu__heading">My Bookings</h2>
+          <p class="side-menu__summary-text" id="sidebar-summary-text">Loading reservations...</p>
+          <a href="#calendar" class="side-menu__cta">Open My Calendar</a>
+        </div>
+
+        <div class="side-menu__section side-menu__hotline">
+          <h2 class="side-menu__heading">Traveler Desk</h2>
+          <p class="side-menu__meta">Daily 09:00 &ndash; 19:00</p>
+          <a href="tel:+998712384510" class="side-menu__phone">+998 71 238 45 10</a>
+        </div>
+      </aside>
+
+      <main class="main-area" id="main-area">
+        <!-- Stationary Breadcrumbs on Top of Main Block -->
+        <nav class="breadcrumbs" id="breadcrumbs" aria-label="Breadcrumb">
+          <ol class="breadcrumbs__list" id="breadcrumbs-list">
+            <li class="breadcrumbs__item">
+              <a href="#about" class="breadcrumbs__link">Home</a>
+            </li>
+          </ol>
+          <div class="breadcrumbs__status" id="breadcrumbs-status" aria-live="polite"></div>
+        </nav>
+
+        <!-- Error Notification Region (Stationary inside Main Area) -->
+        <div class="error-region" id="error-region" role="alert" aria-live="assertive"></div>
+
+        <!-- Scrollable Content Block Stretched Over All Remaining Space -->
+        <div class="content-block" id="app-content" tabindex="0">
+          <div class="loading-state">
+            <div class="loading-state__spinner" aria-hidden="true"></div>
+            <p class="loading-state__text">Loading Silk Way Tourism Bureau...</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Stationary Compact Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__copy">&copy; 2026 Silk Way Tourism Bureau &middot; Licensed Tour Operator UZ-TB-2026-0419</p>
+        <div class="site-footer__links">
+          <a href="#tours" class="site-footer__link">Excursions</a>
+          <a href="#schedule" class="site-footer__link">Schedule</a>
+          <a href="#calendar" class="site-footer__link">My Calendar</a>
+          <a href="#contacts" class="site-footer__link">Contacts &amp; Map</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Reusable Accessible Modal -->
+  <div class="modal" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-modal-close="true"></div>
+    <div class="modal__dialog" role="document">
+      <header class="modal__header">
+        <h2 class="modal__title" id="modal-title">Details</h2>
+        <button type="button" class="modal__close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      </header>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

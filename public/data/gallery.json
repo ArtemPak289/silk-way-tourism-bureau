@@ -1,0 +1,134 @@
+[
+  {
+    "id": "gal-01",
+    "title": "Registan Square at Golden Hour",
+    "location": "Samarkand",
+    "category": "architecture",
+    "orientation": "panorama",
+    "originalWidth": 960,
+    "originalHeight": 400,
+    "url": "./assets/images/registan-samarkand.jpg",
+    "caption": "Wide panoramic view across the turquoise-tiled madrasahs of Registan Square."
+  },
+  {
+    "id": "gal-02",
+    "title": "Kalyan Minaret Twilight Glow",
+    "location": "Bukhara",
+    "category": "architecture",
+    "orientation": "portrait",
+    "originalWidth": 480,
+    "originalHeight": 720,
+    "url": "./assets/images/bukhara-old-city.jpg",
+    "caption": "Vertical architectural portrait capturing the 12th-century Kalyan Minaret at dusk."
+  },
+  {
+    "id": "gal-03",
+    "title": "Festive Plov & Samarkand Table",
+    "location": "Tashkent",
+    "category": "culture",
+    "orientation": "square",
+    "originalWidth": 600,
+    "originalHeight": 600,
+    "url": "./assets/images/silk-road-cuisine.jpg",
+    "caption": "Square overhead study of traditional Uzbek plov, pomegranates, and warm flatbread."
+  },
+  {
+    "id": "gal-04",
+    "title": "Chimgan Peaks & Charvak Lake",
+    "location": "Tien Shan Mountains",
+    "category": "nature",
+    "orientation": "landscape",
+    "originalWidth": 800,
+    "originalHeight": 450,
+    "url": "./assets/images/chimgan-mountains.jpg",
+    "caption": "Crisp alpine peaks rising above emerald Charvak reservoir waters."
+  },
+  {
+    "id": "gal-05",
+    "title": "Tashkent Turquoise Dome & Arches",
+    "location": "Tashkent",
+    "category": "architecture",
+    "orientation": "portrait",
+    "originalWidth": 480,
+    "originalHeight": 720,
+    "url": "./assets/images/tashkent-architecture.jpg",
+    "caption": "Tall sandstone arches and turquoise dome craftsmanship in historic Tashkent."
+  },
+  {
+    "id": "gal-06",
+    "title": "Chorsu Bazaar Spices & Textiles",
+    "location": "Tashkent",
+    "category": "culture",
+    "orientation": "square",
+    "originalWidth": 600,
+    "originalHeight": 600,
+    "url": "./assets/images/chorsu-bazaar-spices.jpg",
+    "caption": "Vibrant saffron, dried apricots, and silk displays beneath the Chorsu market dome."
+  },
+  {
+    "id": "gal-07",
+    "title": "Khiva Ichan Kala Fortress Walls",
+    "location": "Khiva",
+    "category": "architecture",
+    "orientation": "panorama",
+    "originalWidth": 960,
+    "originalHeight": 400,
+    "url": "./assets/images/khiva-ichan-kala.jpg",
+    "caption": "Panoramic sunset sweep over Khiva's mudbrick ramparts and azure minarets."
+  },
+  {
+    "id": "gal-08",
+    "title": "Margilan Ikat Handloom Studio",
+    "location": "Fergana Valley",
+    "category": "culture",
+    "orientation": "portrait",
+    "originalWidth": 480,
+    "originalHeight": 720,
+    "url": "./assets/images/silk-weaving-margilan.jpg",
+    "caption": "Vertical documentary capture of vibrant ikat silk weaving in a sunlit workshop."
+  },
+  {
+    "id": "gal-09",
+    "title": "Aydarkul Desert Yurt Camp",
+    "location": "Kyzylkum Desert",
+    "category": "nature",
+    "orientation": "landscape",
+    "originalWidth": 800,
+    "originalHeight": 450,
+    "url": "./assets/images/aydarkul-yurt-camp.jpg",
+    "caption": "Golden desert sunset over traditional felt yurts and Bactrian camels."
+  },
+  {
+    "id": "gal-10",
+    "title": "Ak-Saray Monumental Mosaic Arch",
+    "location": "Shahrisabz",
+    "category": "architecture",
+    "orientation": "portrait",
+    "originalWidth": 480,
+    "originalHeight": 720,
+    "url": "./assets/images/shahrisabz-portal.jpg",
+    "caption": "Towering 14th-century mosaic portal framed by verdant palace gardens."
+  },
+  {
+    "id": "gal-11",
+    "title": "Lantern & Maqom Courtyard Night",
+    "location": "Tashkent",
+    "category": "culture",
+    "orientation": "landscape",
+    "originalWidth": 800,
+    "originalHeight": 450,
+    "url": "./assets/images/navruz-lantern-festival.jpg",
+    "caption": "Warm glowing silk lanterns illuminating traditional Silk Road evening musicians."
+  },
+  {
+    "id": "gal-12",
+    "title": "Emerald Lake Kayaking Expedition",
+    "location": "Charvak Reservoir",
+    "category": "nature",
+    "orientation": "landscape",
+    "originalWidth": 800,
+    "originalHeight": 450,
+    "url": "./assets/images/charvak-kayaking.jpg",
+    "caption": "Bright kayaks gliding across tranquil turquoise alpine waters."
+  }
+]

@@ -1,0 +1,743 @@
+[
+  {
+    "id": "tour-01",
+    "title": "Registan Dawn & Timurid Samarkand",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Samarkand",
+    "date": "2026-12-14",
+    "time": "07:30",
+    "duration": "10 hours",
+    "price": 85,
+    "totalSeats": 16,
+    "bookedSeats": 11,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/registan-samarkand.jpg",
+    "shortDescription": "High-speed rail excursion to Registan Square, Gur-e-Amir, and Shah-i-Zinda with architectural scholar commentary.",
+    "description": "Travel comfortably from Tashkent to Samarkand to explore three centuries of turquoise tilework, astronomy at Ulugh Beg Observatory, and quiet artisan courtyards before sunset.",
+    "meetingPoint": "Tashkent North Railway Station — Main Concourse",
+    "highlights": [
+      "Private curator entry to Ulugh Beg & Sher-Dor Madrasahs",
+      "Traditional Samarkand non bread tasting at Siab Bazaar",
+      "Small group limited to 16 travelers with audio headsets"
+    ],
+    "schedule": [
+      { "time": "07:30", "activity": "Board Afrosiyob express train from Tashkent" },
+      { "time": "10:00", "activity": "Guided architectural walk across Registan Square" },
+      { "time": "13:00", "activity": "Courtyard lunch & Samarkand plov tasting" },
+      { "time": "14:45", "activity": "Shah-i-Zinda necropolis & Bibi-Khanym Mosque" },
+      { "time": "17:30", "activity": "Return transfer and wrap-up debrief" }
+    ]
+  },
+  {
+    "id": "tour-02",
+    "title": "Chimgan Winter Ridge & Cable Car Escape",
+    "category": "nature",
+    "type": "excursion",
+    "location": "Chimgan Mountains",
+    "date": "2026-12-16",
+    "time": "08:00",
+    "duration": "8 hours",
+    "price": 62,
+    "totalSeats": 14,
+    "bookedSeats": 9,
+    "guide": "Timur Alimov",
+    "difficulty": "Moderate",
+    "rating": 4.8,
+    "image": "./assets/images/chimgan-mountains.jpg",
+    "shortDescription": "Panoramic Tien Shan mountain ascent, Amirsoy gondola ride, and alpine tea overlooking Charvak reservoir.",
+    "description": "Escape the city bustle for crisp alpine air in the Western Tien Shan range. Enjoy scenic overlooks, a gentle guided snow-ridge walk, and warm mountain herbal tea.",
+    "meetingPoint": "Silk Way Bureau — 107B Amir Temur Ave",
+    "highlights": [
+      "Round-trip alpine minibus with panoramic windows",
+      "Scenic gondola ascent to 2,290m viewpoint",
+      "Hot samovar tea & mountain honey stop"
+    ],
+    "schedule": [
+      { "time": "08:00", "activity": "Departure from Tashkent Flagship Bureau" },
+      { "time": "10:00", "activity": "Gondola ascent and panoramic ridge walk" },
+      { "time": "12:45", "activity": "Alpine chalet lunch overlooking the valley" },
+      { "time": "14:30", "activity": "Charvak reservoir overlook photo stop" },
+      { "time": "16:00", "activity": "Return arrival in Tashkent" }
+    ]
+  },
+  {
+    "id": "tour-03",
+    "title": "Twilight Minarets of Old Bukhara",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Bukhara",
+    "date": "2026-12-18",
+    "time": "15:00",
+    "duration": "5 hours",
+    "price": 54,
+    "totalSeats": 12,
+    "bookedSeats": 10,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 5.0,
+    "image": "./assets/images/bukhara-old-city.jpg",
+    "shortDescription": "Lantern-lit stroll through Po-i-Kalyan, historic trading domes, and Lyabi-Hauz tea houses.",
+    "description": "Experience Old Bukhara as daylight fades and amber lanterns illuminate the 12th-century Kalyan Minaret, vaulted silk bazaars, and quiet medieval caravanserais.",
+    "meetingPoint": "Bukhara Lyabi-Hauz Office — Poolside Terrace",
+    "highlights": [
+      "Sunset access to Ark Citadel ramparts",
+      "Private spice & saffron tea tasting in a 16th-century dome",
+      "Intimate group capped at 12 participants"
+    ],
+    "schedule": [
+      { "time": "15:00", "activity": "Meet at Lyabi-Hauz ensemble and historical briefing" },
+      { "time": "16:15", "activity": "Explore Toki Sarrofon & Toki Zargaron trading domes" },
+      { "time": "17:45", "activity": "Golden hour photography at Po-i-Kalyan square" },
+      { "time": "19:00", "activity": "Spiced herbal tea and sweets at Silk Road Tearoom" }
+    ]
+  },
+  {
+    "id": "tour-04",
+    "title": "Khiva Ichan Kala Walled City Expedition",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Khiva",
+    "date": "2026-12-19",
+    "time": "09:00",
+    "duration": "7 hours",
+    "price": 78,
+    "totalSeats": 15,
+    "bookedSeats": 15,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/khiva-ichan-kala.jpg",
+    "shortDescription": "Complete architectural immersion inside UNESCO-listed Ichan Kala mud-brick fortress and Juma Mosque.",
+    "description": "Walk through the living open-air museum of Khiva, from the 213 carved wooden pillars of Juma Mosque to the emerald-tiled Kalta Minor minaret and Kuhna Ark watchtower.",
+    "meetingPoint": "Ata Darvoza West Gate, Khiva",
+    "highlights": [
+      "All-inclusive UNESCO monument pass",
+      "Woodcarving workshop demonstration with master artisan",
+      "Sunset terrace view from Kuhna Ark bastion"
+    ],
+    "schedule": [
+      { "time": "09:00", "activity": "West Gate welcome & Kalta Minor overview" },
+      { "time": "10:30", "activity": "Juma Mosque & Tash-Khovli harem courtyard" },
+      { "time": "13:00", "activity": "Khorezmian shivit oshi lunch in a heritage house" },
+      { "time": "14:45", "activity": "Islam Khoja complex & fortress wall walk" }
+    ]
+  },
+  {
+    "id": "tour-05",
+    "title": "Master Plov & Tashkent Culinary Studio",
+    "category": "gastronomy",
+    "type": "event",
+    "location": "Tashkent",
+    "date": "2026-12-20",
+    "time": "11:00",
+    "duration": "4 hours",
+    "price": 45,
+    "totalSeats": 10,
+    "bookedSeats": 7,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/silk-road-cuisine.jpg",
+    "shortDescription": "Hands-on festive wedding plov cooking class with Chorsu spice selection and ceramic plating.",
+    "description": "Join culinary curator Madina Rustamova to select yellow carrots, devzira rice, and barberries, then cook authentic Tashkent plov over an open kazan alongside fresh achichuk salad.",
+    "meetingPoint": "Old City Culinary Courtyard, Sebzar St 22",
+    "highlights": [
+      "Cook side-by-side with a master oshpaz chef",
+      "Take-home printed recipe booklet & spice pouch",
+      "Family-style feast with pomegranate tea"
+    ],
+    "schedule": [
+      { "time": "11:00", "activity": "Welcome green tea & spice aroma introduction" },
+      { "time": "11:45", "activity": "Ingredient prep and kazan zirvak slow-simmer" },
+      { "time": "13:15", "activity": "Tandoor samsa baking demonstration" },
+      { "time": "14:00", "activity": "Festive communal platter lunch & tasting" }
+    ]
+  },
+  {
+    "id": "tour-06",
+    "title": "Winter Solstice Lantern & Maqom Evening",
+    "category": "events",
+    "type": "event",
+    "location": "Tashkent",
+    "date": "2026-12-21",
+    "time": "18:30",
+    "duration": "3.5 hours",
+    "price": 38,
+    "totalSeats": 24,
+    "bookedSeats": 18,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 5.0,
+    "image": "./assets/images/navruz-lantern-festival.jpg",
+    "shortDescription": "Candlelit courtyard concert featuring classical Shashmaqom ensembles, lanterns, and winter treats.",
+    "description": "Celebrate the longest night of the year under hand-painted silk lanterns in a restored 19th-century madrasah courtyard with live dutar, tanbur, and doira masters.",
+    "meetingPoint": "Abulkasym Madrasah Courtyard, Tashkent",
+    "highlights": [
+      "Reserved front-courtyard seating with heated rugs",
+      "Live classical Shashmaqom acoustic ensemble",
+      "Warm spiced quince punch & artisan pastries"
+    ],
+    "schedule": [
+      { "time": "18:30", "activity": "Lantern lighting & courtyard welcome refreshments" },
+      { "time": "19:15", "activity": "First acoustic set: Bukhara & Khorezm suites" },
+      { "time": "20:30", "activity": "Intermission tea service & artisan gallery stroll" },
+      { "time": "21:00", "activity": "Finale ensemble performance & meet the musicians" }
+    ]
+  },
+  {
+    "id": "tour-07",
+    "title": "Aydarkul Desert Yurt & Stargazing Overnight",
+    "category": "adventure",
+    "type": "excursion",
+    "location": "Kyzylkum Desert",
+    "date": "2026-12-22",
+    "time": "12:00",
+    "duration": "22 hours",
+    "price": 145,
+    "totalSeats": 12,
+    "bookedSeats": 8,
+    "guide": "Timur Alimov",
+    "difficulty": "Moderate",
+    "rating": 4.9,
+    "image": "./assets/images/aydarkul-yurt-camp.jpg",
+    "shortDescription": "Bactrian camel trek across red dunes, cozy heated yurt stay, campfire songs, and telescope astronomy.",
+    "description": "Journey into the serene Kyzylkum desert near Lake Aydarkul. Ride camels at sunset, dine around a crackling saxaul campfire, and observe winter constellations through our bureau telescope.",
+    "meetingPoint": "Samarkand Registan Desk — Departure Lounge",
+    "highlights": [
+      "Heated traditional Kazakh-style felt yurts",
+      "Guided desert astronomy session with 8-inch telescope",
+      "Sunset camel ride & lakeside breakfast"
+    ],
+    "schedule": [
+      { "time": "12:00", "activity": "Transfer from Samarkand via Nurata holy spring" },
+      { "time": "16:00", "activity": "Yurt camp check-in & sunset camel caravan" },
+      { "time": "19:00", "activity": "Campfire dinner with Kazakh akyn folk songs" },
+      { "time": "21:00", "activity": "Deep-sky telescope stargazing session" },
+      { "time": "08:30", "activity": "Morning shore walk at Aydarkul Lake & return" }
+    ]
+  },
+  {
+    "id": "tour-08",
+    "title": "Chorsu Bazaar Aromas & Spice Trail",
+    "category": "gastronomy",
+    "type": "excursion",
+    "location": "Tashkent",
+    "date": "2026-12-24",
+    "time": "09:30",
+    "duration": "3.5 hours",
+    "price": 34,
+    "totalSeats": 12,
+    "bookedSeats": 5,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "image": "./assets/images/chorsu-bazaar-spices.jpg",
+    "shortDescription": "Curated tasting walk beneath the iconic turquoise Chorsu dome sampling breads, dried fruits, and cheeses.",
+    "description": "Navigate Tashkent's centuries-old domed bazaar like a local chef. Taste warm patir flatbread straight from clay tandoors, mountain honey, roasted almonds, and kurt.",
+    "meetingPoint": "Chorsu Metro Station — Central Dome Plaza",
+    "highlights": [
+      "8 generous tasting stops included",
+      "Meet multi-generation bakers and spice blenders",
+      "Visit Kukeldash Madrasah overlooking the market"
+    ],
+    "schedule": [
+      { "time": "09:30", "activity": "Meet outside Kukeldash Madrasah & bazaar history" },
+      { "time": "10:15", "activity": "Tandoor bakery alley & hot bread tasting" },
+      { "time": "11:15", "activity": "Spice terraces, saffron & dried apricot sampling" },
+      { "time": "12:15", "activity": "Artisan pottery lane & tea house finale" }
+    ]
+  },
+  {
+    "id": "tour-09",
+    "title": "Margilan Ikat Silk Weaving Atelier",
+    "category": "events",
+    "type": "event",
+    "location": "Margilan, Fergana Valley",
+    "date": "2026-12-26",
+    "time": "08:30",
+    "duration": "9 hours",
+    "price": 92,
+    "totalSeats": 10,
+    "bookedSeats": 4,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/silk-weaving-margilan.jpg",
+    "shortDescription": "Behind-the-scenes artisan event at Yodgorlik silk factory with natural dye workshop and handloom demo.",
+    "description": "Cross the Kamchik mountain pass into the verdant Fergana Valley to witness every stage of traditional abrbandi ikat silk creation — from cocoon reeling to walnut-husk dyeing.",
+    "meetingPoint": "Tashkent Flagship Bureau — Main Entrance",
+    "highlights": [
+      "Hands-on natural pomegranate & indigo dye mini-session",
+      "Private tour of historic Yodgorlik handloom studio",
+      "Rishtan blue ceramic studio bonus stop"
+    ],
+    "schedule": [
+      { "time": "08:30", "activity": "Scenic train departure through Kamchik Pass" },
+      { "time": "12:00", "activity": "Cocoon spinning & tie-dye pattern binding tour" },
+      { "time": "14:00", "activity": "Fergana courtyard lunch with local weavers" },
+      { "time": "15:30", "activity": "Handloom weaving trial & textile gallery" }
+    ]
+  },
+  {
+    "id": "tour-10",
+    "title": "Tashkent Architectural Heritage & Metro Domes",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Tashkent",
+    "date": "2026-12-27",
+    "time": "10:00",
+    "duration": "4.5 hours",
+    "price": 32,
+    "totalSeats": 18,
+    "bookedSeats": 12,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "image": "./assets/images/tashkent-architecture.jpg",
+    "shortDescription": "From Hazrati Imam turquoise domes to Cosmic modernist Soviet mosaics and palatial underground stations.",
+    "description": "Trace Tashkent's layered urban story across centuries — medieval Islamic manuscripts, 19th-century brickwork, 1966 seismic modernism, and marble-clad metro palaces.",
+    "meetingPoint": "Hazrati Imam Square — Fountain Plaza",
+    "highlights": [
+      "View the 7th-century Uthman Quran library complex",
+      "Curated photography ride across 5 iconic metro stations",
+      "Modernist mosaic architecture walking map included"
+    ],
+    "schedule": [
+      { "time": "10:00", "activity": "Hazrati Imam complex & Barak-Khan Madrasah" },
+      { "time": "11:45", "activity": "Guided underground tour: Alisher Navoi & Kosmonavtlar" },
+      { "time": "13:15", "activity": "State Museum of Applied Arts carved ganch halls" },
+      { "time": "14:15", "activity": "Coffee & Q&A at Broadway Promenade" }
+    ]
+  },
+  {
+    "id": "tour-11",
+    "title": "Shahrisabz & Tahtakaracha Mountain Pass",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Shahrisabz",
+    "date": "2026-12-28",
+    "time": "08:30",
+    "duration": "8.5 hours",
+    "price": 74,
+    "totalSeats": 12,
+    "bookedSeats": 6,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "image": "./assets/images/shahrisabz-portal.jpg",
+    "shortDescription": "Dramatic mountain pass drive from Samarkand to the colossal mosaic ruins of Ak-Saray Palace.",
+    "description": "Ascend the winding Zarafshan mountains to Amir Temur's green birthplace, exploring monumental mosaic portals, plane-tree shrines, and mountain bazaar orchards.",
+    "meetingPoint": "Samarkand Registan Desk",
+    "highlights": [
+      "Photo stops at Demon Plateau granite boulders",
+      "Monumental Ak-Saray palace portal interpretation",
+      "Mountain pass tandoor lamb & flatbread tasting"
+    ],
+    "schedule": [
+      { "time": "08:30", "activity": "Scenic SUV drive across Tahtakaracha Pass" },
+      { "time": "10:30", "activity": "Ak-Saray Palace ruins & Dorut Tilovat complex" },
+      { "time": "13:00", "activity": "Mountain pass lunch overlooking walnut valleys" },
+      { "time": "15:00", "activity": "Return descent into Samarkand" }
+    ]
+  },
+  {
+    "id": "tour-12",
+    "title": "Charvak Alpine Lake Kayaking & Shore Picnic",
+    "category": "adventure",
+    "type": "excursion",
+    "location": "Charvak Reservoir",
+    "date": "2026-12-29",
+    "time": "08:30",
+    "duration": "7.5 hours",
+    "price": 68,
+    "totalSeats": 10,
+    "bookedSeats": 10,
+    "guide": "Timur Alimov",
+    "difficulty": "Moderate",
+    "rating": 4.9,
+    "image": "./assets/images/charvak-kayaking.jpg",
+    "shortDescription": "Guided calm-water paddling in sheltered emerald coves with full dry-gear, safety briefing, and lakeside lunch.",
+    "description": "Paddle across mirror-still mountain bays framed by soaring snow peaks. Beginner-friendly tandem and solo kayaks with certified water-safety instruction and warm lakeside catering.",
+    "meetingPoint": "Silk Way Bureau — 107B Amir Temur Ave",
+    "highlights": [
+      "All kayaks, dry bags, and thermal wetsuits provided",
+      "Certified mountain water rescue guide",
+      "Hot lakeside barbecue picnic"
+    ],
+    "schedule": [
+      { "time": "08:30", "activity": "Transfer from Tashkent to Charvak North Cove" },
+      { "time": "10:15", "activity": "Safety briefing & gear fitting on pebble beach" },
+      { "time": "10:45", "activity": "Guided 2-hour paddle along turquoise canyon cliffs" },
+      { "time": "13:15", "activity": "Lakeside picnic & warm herbal tea" }
+    ]
+  },
+  {
+    "id": "tour-13",
+    "title": "New Year's Eve Silk Road Gala Concert",
+    "category": "events",
+    "type": "event",
+    "location": "Samarkand",
+    "date": "2026-12-31",
+    "time": "19:30",
+    "duration": "4.5 hours",
+    "price": 115,
+    "totalSeats": 20,
+    "bookedSeats": 17,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 5.0,
+    "image": "./assets/images/navruz-lantern-festival.jpg",
+    "shortDescription": "Festive year-end banquet, orchestral Silk Road fusion performance, and illuminated Registan countdown.",
+    "description": "Ring in the New Year in historic Samarkand with a four-course regional tasting dinner, live folk-symphonic music, and a guided midnight lantern promenade beside Registan.",
+    "meetingPoint": "Samarkand Registan Desk — VIP Courtyard",
+    "highlights": [
+      "Four-course celebratory Silk Road dinner",
+      "Live chamber orchestra & traditional percussion",
+      "Midnight fireworks view from private terrace"
+    ],
+    "schedule": [
+      { "time": "19:30", "activity": "Sparkling pomegranate welcome reception" },
+      { "time": "20:30", "activity": "Festive banquet & live musical performances" },
+      { "time": "23:15", "activity": "Lantern walk to Registan viewpoint" },
+      { "time": "00:00", "activity": "New Year midnight toast & fireworks" }
+    ]
+  },
+  {
+    "id": "tour-14",
+    "title": "Beldersay Snowshoe & Cedar Valley Trek",
+    "category": "nature",
+    "type": "excursion",
+    "location": "Beldersay Gorge",
+    "date": "2027-01-03",
+    "time": "08:00",
+    "duration": "7 hours",
+    "price": 59,
+    "totalSeats": 12,
+    "bookedSeats": 4,
+    "guide": "Timur Alimov",
+    "difficulty": "Challenging",
+    "rating": 4.8,
+    "image": "./assets/images/chimgan-mountains.jpg",
+    "shortDescription": "Guided backcountry snowshoe trail through ancient juniper forests to ancient mountain petroglyphs.",
+    "description": "Step off the groomed paths into quiet juniper groves above Beldersay Gorge. Learn wildlife tracking, spot soaring mountain eagles, and warm up with campfire shurpa soup.",
+    "meetingPoint": "Silk Way Bureau — 107B Amir Temur Ave",
+    "highlights": [
+      "Snowshoes and trekking poles included",
+      "Ancient Bronze Age mountain petroglyph overlook",
+      "Hearty hot soup & mountain flatbread lunch"
+    ],
+    "schedule": [
+      { "time": "08:00", "activity": "Minibus transfer to Beldersay trailhead" },
+      { "time": "09:45", "activity": "Equipment check & guided juniper forest ascent" },
+      { "time": "12:30", "activity": "Ridge picnic & warm mountain shurpa" },
+      { "time": "13:45", "activity": "Descent along marble creek trail" }
+    ]
+  },
+  {
+    "id": "tour-15",
+    "title": "Samarkand Wine & Vineyard Cellar Tasting",
+    "category": "gastronomy",
+    "type": "event",
+    "location": "Samarkand",
+    "date": "2027-01-05",
+    "time": "16:00",
+    "duration": "3 hours",
+    "price": 49,
+    "totalSeats": 14,
+    "bookedSeats": 8,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "image": "./assets/images/silk-road-cuisine.jpg",
+    "shortDescription": "Historic 1868 winery cellar tour with sommelier-guided tasting of 10 Uzbek vintages and artisan pairings.",
+    "description": "Discover Central Asia's oldest winemaking heritage inside vaulted 19th-century oak cellars. Pair sun-ripened regional vintages with local walnuts, raisins, and aged cheeses.",
+    "meetingPoint": "Khovrenko Historic Winery Gate, Samarkand",
+    "highlights": [
+      "10 curated vintage pours with tasting notes",
+      "Historic wine museum archive tour",
+      "Artisanal dried fruit & cheese pairing board"
+    ],
+    "schedule": [
+      { "time": "16:00", "activity": "Historic cellar museum tour" },
+      { "time": "16:45", "activity": "Sommelier tasting flight of dry & dessert wines" },
+      { "time": "18:15", "activity": "Cellar shop & Q&A with head winemaker" }
+    ]
+  },
+  {
+    "id": "tour-16",
+    "title": "Bukhara Ceramic & Miniature Painting Studio",
+    "category": "events",
+    "type": "event",
+    "location": "Bukhara",
+    "date": "2027-01-07",
+    "time": "10:30",
+    "duration": "4 hours",
+    "price": 52,
+    "totalSeats": 8,
+    "bookedSeats": 6,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/bukhara-old-city.jpg",
+    "shortDescription": "Intimate workshop inside a 7th-generation master's studio painting Persian-style miniatures on mulberry paper.",
+    "description": "Learn squirrel-hair brushwork, lapis lazuli mineral pigments, and classic Bukhara geometric motifs directly from master calligraphers and Gijduvan ceramicists.",
+    "meetingPoint": "Bukhara Lyabi-Hauz Office",
+    "highlights": [
+      "All handmade Samarkand mulberry paper & pigments included",
+      "Create and keep your own framed miniature artwork",
+      "Intimate 8-seat artisan courtyard setting"
+    ],
+    "schedule": [
+      { "time": "10:30", "activity": "Studio welcome & mineral pigment grinding demo" },
+      { "time": "11:15", "activity": "Guided miniature painting session" },
+      { "time": "13:15", "activity": "Bukhara tea break & ceramic glazing preview" }
+    ]
+  },
+  {
+    "id": "tour-17",
+    "title": "Golden Sunset Photography Walk in Khiva",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Khiva",
+    "date": "2027-01-09",
+    "time": "15:30",
+    "duration": "3.5 hours",
+    "price": 42,
+    "totalSeats": 10,
+    "bookedSeats": 3,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/khiva-ichan-kala.jpg",
+    "shortDescription": "Curated architectural photography walk hitting rooftops, quiet alleys, and glowing minarets at golden hour.",
+    "description": "Whether shooting on a smartphone or full-frame camera, capture Khiva's mudbrick textures and turquoise reflections with compositional coaching and exclusive rooftop access.",
+    "meetingPoint": "East Gate Palvan Darvoza, Khiva",
+    "highlights": [
+      "Exclusive access to two historic terrace rooftops",
+      "Composition tips for architectural & street portraits",
+      "Post-walk review over mint tea"
+    ],
+    "schedule": [
+      { "time": "15:30", "activity": "Light study along East Gate alleys" },
+      { "time": "16:45", "activity": "Private rooftop shoot facing Islam Khoja minaret" },
+      { "time": "18:00", "activity": "Blue-hour lantern reflections & tea" }
+    ]
+  },
+  {
+    "id": "tour-18",
+    "title": "Nurata Sacred Springs & Petroglyph Valley",
+    "category": "nature",
+    "type": "excursion",
+    "location": "Nurata Mountains",
+    "date": "2027-01-11",
+    "time": "08:00",
+    "duration": "9 hours",
+    "price": 76,
+    "totalSeats": 14,
+    "bookedSeats": 5,
+    "guide": "Timur Alimov",
+    "difficulty": "Moderate",
+    "rating": 4.8,
+    "image": "./assets/images/aydarkul-yurt-camp.jpg",
+    "shortDescription": "Explore Alexander the Great's hilltop fortress ruins, crystal spring fish, and Sarmishsay rock carvings.",
+    "description": "Combine mountain heritage and desert edge scenery with a visit to Nurata's ancient karez underground water canals and over 4,000 prehistoric rock carvings in Sarmishsay Gorge.",
+    "meetingPoint": "Samarkand Registan Desk",
+    "highlights": [
+      "Walk Alexander the Great's ancient citadel ridge",
+      "Guided rock-art trail in Sarmishsay Gorge",
+      "Homestyle lunch in a mountain village"
+    ],
+    "schedule": [
+      { "time": "08:00", "activity": "Depart Samarkand toward Nurata foothills" },
+      { "time": "10:30", "activity": "Chashma spring complex & hillside fortress" },
+      { "time": "13:00", "activity": "Village guesthouse lunch & homemade yogurt" },
+      { "time": "14:30", "activity": "Sarmishsay petroglyph canyon walk" }
+    ]
+  },
+  {
+    "id": "tour-19",
+    "title": "Tashkent Night Bazaar & Street Food Safari",
+    "category": "gastronomy",
+    "type": "excursion",
+    "location": "Tashkent",
+    "date": "2027-01-13",
+    "time": "18:00",
+    "duration": "3.5 hours",
+    "price": 39,
+    "totalSeats": 12,
+    "bookedSeats": 9,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "image": "./assets/images/chorsu-bazaar-spices.jpg",
+    "shortDescription": "Evening culinary adventure tasting charcoal shashlik, crispy khanum, manti dumplings, and halva.",
+    "description": "Follow the sizzle of charcoal grills and glowing lanterns across Tashkent's liveliest evening food alleys. Sample six iconic street dishes with stories of regional recipes.",
+    "meetingPoint": "Tashkent Flagship Bureau — Lobby",
+    "highlights": [
+      "6 signature hot evening tastings included",
+      "Visit a family-run tandoor samsa oven",
+      "Conclude with artisanal saffron ice cream & tea"
+    ],
+    "schedule": [
+      { "time": "18:00", "activity": "Meet & warm pumpkin manti appetizer" },
+      { "time": "19:00", "activity": "Charcoal shashlik & tandoor flatbread alley" },
+      { "time": "20:15", "activity": "Sweet halva & spiced tea finish" }
+    ]
+  },
+  {
+    "id": "tour-20",
+    "title": "Fergana Valley Pottery & Silk Festival",
+    "category": "events",
+    "type": "event",
+    "location": "Rishtan & Margilan",
+    "date": "2027-01-15",
+    "time": "08:00",
+    "duration": "11 hours",
+    "price": 98,
+    "totalSeats": 16,
+    "bookedSeats": 11,
+    "guide": "Madina Rustamova",
+    "difficulty": "Easy",
+    "rating": 4.9,
+    "image": "./assets/images/silk-weaving-margilan.jpg",
+    "shortDescription": "Full-day seasonal craft festival celebrating Rishtan turquoise glaze ceramics and Margilan silk looms.",
+    "description": "Celebrate the master craftsmen of Fergana Valley during our bureau's winter craft showcase featuring kiln openings, potter wheel trials, and live folk music.",
+    "meetingPoint": "Tashkent North Railway Station",
+    "highlights": [
+      "Watch a live Rishtan wood-fired kiln unloading",
+      "Try shaping clay on a traditional kick-wheel",
+      "Exclusive artisan market discounts for guests"
+    ],
+    "schedule": [
+      { "time": "08:00", "activity": "Express rail journey into Fergana Valley" },
+      { "time": "11:30", "activity": "Rishtan ceramic workshop & glaze demonstration" },
+      { "time": "14:00", "activity": "Festive valley lunch & music performance" },
+      { "time": "15:30", "activity": "Margilan silk loom exhibition & return" }
+    ]
+  },
+  {
+    "id": "tour-21",
+    "title": "Ugam-Chatkal Waterfall & Canyon Hike",
+    "category": "nature",
+    "type": "excursion",
+    "location": "Ugam-Chatkal National Park",
+    "date": "2027-01-17",
+    "time": "07:45",
+    "duration": "8.5 hours",
+    "price": 64,
+    "totalSeats": 14,
+    "bookedSeats": 6,
+    "guide": "Timur Alimov",
+    "difficulty": "Moderate",
+    "rating": 4.8,
+    "image": "./assets/images/charvak-kayaking.jpg",
+    "shortDescription": "Guided river gorge trek past frozen icicle cascades, turquoise pools, and dramatic limestone cliffs.",
+    "description": "Explore the dramatic Paltau and Gulkam canyon trails inside Ugam-Chatkal National Park with an experienced wilderness naturalist and hot trail thermos breaks.",
+    "meetingPoint": "Silk Way Bureau — 107B Amir Temur Ave",
+    "highlights": [
+      "National Park entry permits handled for you",
+      "Birch grove & 38-meter waterfall viewpoint",
+      "Trail lunch pack & hot ginger tea"
+    ],
+    "schedule": [
+      { "time": "07:45", "activity": "4x4 transfer to Ugam-Chatkal Park gate" },
+      { "time": "09:45", "activity": "Guided canyon walk to Paltau Waterfall" },
+      { "time": "12:30", "activity": "Sunny meadow picnic & tea" },
+      { "time": "14:00", "activity": "Scenic loop return via birch forest" }
+    ]
+  },
+  {
+    "id": "tour-22",
+    "title": "Secret Courtyards of Historic Tashkent",
+    "category": "cultural",
+    "type": "excursion",
+    "location": "Tashkent",
+    "date": "2027-01-19",
+    "time": "14:00",
+    "duration": "3.5 hours",
+    "price": 29,
+    "totalSeats": 15,
+    "bookedSeats": 4,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "image": "./assets/images/tashkent-architecture.jpg",
+    "shortDescription": "Discover hidden mahalla lanes, carved cedar doors, and family-run tea courtyards off the tourist map.",
+    "description": "Step behind Tashkent's boulevards into tranquil adobe mahalla neighborhoods where neighbors still gather around plane trees and artisan families preserve centuries-old woodcarving.",
+    "meetingPoint": "Chorsu Old Town Archway",
+    "highlights": [
+      "Visit a private 1905 courtyard home",
+      "Carved walnut-wood workshop demo",
+      "Relaxed pace suitable for all ages"
+    ],
+    "schedule": [
+      { "time": "14:00", "activity": "Enter Eski Juva mahalla lanes" },
+      { "time": "15:00", "activity": "Private courtyard tea with local elders" },
+      { "time": "16:15", "activity": "Artisan woodcarving studio & calligraphy" }
+    ]
+  },
+  {
+    "id": "tour-23",
+    "title": "Aral Plateau & Desert Canyon 4x4 Odyssey",
+    "category": "adventure",
+    "type": "excursion",
+    "location": "Ustyurt Plateau",
+    "date": "2027-01-22",
+    "time": "07:00",
+    "duration": "12 hours",
+    "price": 165,
+    "totalSeats": 8,
+    "bookedSeats": 5,
+    "guide": "Timur Alimov",
+    "difficulty": "Challenging",
+    "rating": 4.9,
+    "image": "./assets/images/aydarkul-yurt-camp.jpg",
+    "shortDescription": "Expedition-grade 4x4 traverse across sculpted white chalk canyons, fossil beds, and panoramic plateau cliffs.",
+    "description": "Journey across the dramatic geological formations of the Ustyurt cliffs in equipped expedition 4x4 vehicles with satellite comms, field lunches, and dramatic sunset vistas.",
+    "meetingPoint": "Nukus Regional Partner Lounge / Fly-in Transfer",
+    "highlights": [
+      "Maximum 4 guests per 4x4 Land Cruiser",
+      "Chalk canyon panoramic ridge stops",
+      "Field expedition lunch & desert geology guide"
+    ],
+    "schedule": [
+      { "time": "07:00", "activity": "4x4 convoy briefing & plateau departure" },
+      { "time": "10:30", "activity": "White chalk canyon rim exploration" },
+      { "time": "13:00", "activity": "Desert canyon picnic & fossil spotting" },
+      { "time": "16:30", "activity": "Golden hour panorama & return drive" }
+    ]
+  },
+  {
+    "id": "tour-24",
+    "title": "Timurid Tilework & Mosaic Restoration Talk",
+    "category": "events",
+    "type": "event",
+    "location": "Shahrisabz",
+    "date": "2027-01-25",
+    "time": "11:00",
+    "duration": "4 hours",
+    "price": 46,
+    "totalSeats": 16,
+    "bookedSeats": 7,
+    "guide": "Dilnoza Karimova",
+    "difficulty": "Easy",
+    "rating": 4.8,
+    "image": "./assets/images/shahrisabz-portal.jpg",
+    "shortDescription": "Exclusive conservation seminar with master tile restorers explaining cobalt majolica and kufic calligraphy.",
+    "description": "Go behind the conservation scaffolding with master tile artisans to examine how turquoise glazes, geometric girih stars, and monumental calligraphic friezes are preserved.",
+    "meetingPoint": "Ak-Saray Heritage Pavilion, Shahrisabz",
+    "highlights": [
+      "Assemble your own miniature girih geometric tile",
+      "Live majolica glazing demonstration",
+      "Courtyard coffee & signed monograph booklet"
+    ],
+    "schedule": [
+      { "time": "11:00", "activity": "Illustrated talk on 14th-century cobalt glazes" },
+      { "time": "12:15", "activity": "Hands-on geometric star tile assembly" },
+      { "time": "13:45", "activity": "Guided walk around Ak-Saray portal carvings" }
+    ]
+  }
+]

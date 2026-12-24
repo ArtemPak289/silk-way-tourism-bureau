@@ -1,0 +1,168 @@
+{
+  "name": "Silk Way Tourism Bureau",
+  "shortName": "Silk Way Bureau",
+  "tagline": "Curated Heritage Excursions, Alpine Expeditions & Living Cultural Events",
+  "foundedYear": 2014,
+  "licenseNumber": "UZ-TB-2026-0419",
+  "mission": "Connecting curious travelers with master historians, mountain guides, and local artisans across the historic Silk Road through small-group, thoughtfully paced excursions.",
+  "aboutParagraphs": [
+    "Founded in Tashkent in 2014, Silk Way Tourism Bureau designs intimate cultural excursions, seasonal festivals, and guided alpine expeditions across Uzbekistan's most storied cities and landscapes.",
+    "Every tour in our catalog has strictly capped seating so guests enjoy unhurried conversations with certified historians, authentic family-run dining rooms, and seamless door-to-door logistics. Live seat tracking and your personal excursion calendar keep every reservation organized in one place."
+  ],
+  "highlights": [
+    {
+      "id": "hl-1",
+      "title": "Certified Heritage Guides",
+      "description": "Licensed art historians, archaeologists, and multilingual alpine leaders lead every itinerary.",
+      "icon": "compass"
+    },
+    {
+      "id": "hl-2",
+      "title": "Small-Group Seat Limits",
+      "description": "Capped group capacities (8–24 seats) guarantee personal attention and real-time spot availability.",
+      "icon": "users"
+    },
+    {
+      "id": "hl-3",
+      "title": "Curated Seasonal Events",
+      "description": "Exclusive access to lantern concerts, silk weaving studios, and culinary masterclasses.",
+      "icon": "calendar"
+    },
+    {
+      "id": "hl-4",
+      "title": "Flexible Instant Booking",
+      "description": "Reserve or cancel spots interactively with instant updates to your personal tour calendar.",
+      "icon": "shield"
+    }
+  ],
+  "stats": [
+    { "label": "Years Operating", "value": "12+" },
+    { "label": "Active Excursions", "value": "24" },
+    { "label": "Certified Guides", "value": "38" },
+    { "label": "Guest Rating", "value": "4.9/5" }
+  ],
+  "guides": [
+    {
+      "id": "guide-1",
+      "name": "Dilnoza Karimova",
+      "role": "Lead Architectural Historian",
+      "languages": ["English", "Uzbek", "Russian", "French"],
+      "experienceYears": 11,
+      "specialty": "Samarkand & Bukhara Timurid architecture"
+    },
+    {
+      "id": "guide-2",
+      "name": "Timur Alimov",
+      "role": "Senior Alpine & Nature Guide",
+      "languages": ["English", "Russian", "Uzbek"],
+      "experienceYears": 9,
+      "specialty": "Chimgan ridges, Charvak & Kyzylkum desert treks"
+    },
+    {
+      "id": "guide-3",
+      "name": "Madina Rustamova",
+      "role": "Culinary & Craft Curator",
+      "languages": ["English", "Uzbek", "German"],
+      "experienceYears": 8,
+      "specialty": "Bazaar tastings, plov traditions & Margilan ikat workshops"
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-1",
+      "title": "Golden Hour at Registan Square",
+      "subtitle": "Small-group architectural walks led by Samarkand heritage scholars",
+      "ctaText": "Explore Cultural Tours",
+      "ctaHash": "#tours?category=cultural",
+      "image": "./assets/images/registan-samarkand.jpg",
+      "alt": "Registan Square in Samarkand illuminated at golden hour"
+    },
+    {
+      "id": "slide-2",
+      "title": "Chimgan Peaks & Emerald Charvak",
+      "subtitle": "Guided alpine trails, lakeside kayaking, and panoramic ridge treks",
+      "ctaText": "View Nature Escapes",
+      "ctaHash": "#tours?category=nature",
+      "image": "./assets/images/chimgan-mountains.jpg",
+      "alt": "Snow-dusted Chimgan Mountains overlooking Charvak lake"
+    },
+    {
+      "id": "slide-3",
+      "title": "Evening Lanterns & Living Crafts",
+      "subtitle": "Limited-seat courtyard concerts, bazaar tastings, and artisan studios",
+      "ctaText": "See Upcoming Events",
+      "ctaHash": "#tours?category=events",
+      "image": "./assets/images/navruz-lantern-festival.jpg",
+      "alt": "Evening cultural lantern festival with musicians in a historic courtyard"
+    },
+    {
+      "id": "slide-4",
+      "title": "Starlit Nights at Aydarkul Yurt Camp",
+      "subtitle": "Sunset camel treks and desert astronomy in the Kyzylkum sands",
+      "ctaText": "Discover Adventures",
+      "ctaHash": "#tours?category=adventure",
+      "image": "./assets/images/aydarkul-yurt-camp.jpg",
+      "alt": "Traditional yurts and camels near Aydarkul Lake at sunset"
+    }
+  ],
+  "offices": [
+    {
+      "id": "office-tashkent",
+      "name": "Tashkent Flagship Bureau",
+      "isMain": true,
+      "address": "107B Amir Temur Avenue, Yunusabad District, Tashkent 100084, Uzbekistan",
+      "phone": "+998 71 238 45 10",
+      "email": "hello@silkwaybureau.uz",
+      "hours": "Mon – Sat: 09:00 – 19:00 | Sun: 10:00 – 16:00",
+      "lat": 41.3385,
+      "lng": 69.2846,
+      "bbox": "69.2696,41.3285,69.2996,41.3485"
+    },
+    {
+      "id": "office-samarkand",
+      "name": "Samarkand Registan Desk",
+      "isMain": false,
+      "address": "14 Registan Street, Samarkand 140100, Uzbekistan",
+      "phone": "+998 66 235 18 90",
+      "email": "samarkand@silkwaybureau.uz",
+      "hours": "Daily: 08:30 – 19:30",
+      "lat": 39.6542,
+      "lng": 66.9757,
+      "bbox": "66.9607,39.6442,66.9907,39.6642"
+    },
+    {
+      "id": "office-bukhara",
+      "name": "Bukhara Lyabi-Hauz Office",
+      "isMain": false,
+      "address": "8 Bahauddin Naqshbandi Street, Bukhara 200100, Uzbekistan",
+      "phone": "+998 65 224 62 30",
+      "email": "bukhara@silkwaybureau.uz",
+      "hours": "Daily: 09:00 – 18:30",
+      "lat": 39.7734,
+      "lng": 64.4207,
+      "bbox": "64.4057,39.7634,64.4357,39.7834"
+    }
+  ],
+  "defaultRegistrations": [
+    {
+      "bookingId": "SWB-2026-1001",
+      "tourId": "tour-01",
+      "seats": 2,
+      "fullName": "Guest Traveler",
+      "email": "traveler@example.com",
+      "phone": "+998 90 123 45 67",
+      "notes": "Window seats on Afrosiyob transfer preferred",
+      "registeredAt": "2026-12-08T10:30:00Z"
+    },
+    {
+      "bookingId": "SWB-2026-1002",
+      "tourId": "tour-06",
+      "seats": 1,
+      "fullName": "Guest Traveler",
+      "email": "traveler@example.com",
+      "phone": "+998 90 123 45 67",
+      "notes": "Vegetarian platter option",
+      "registeredAt": "2026-12-09T14:15:00Z"
+    }
+  ]
+}

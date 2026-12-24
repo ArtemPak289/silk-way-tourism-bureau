@@ -1,0 +1,62 @@
+// Brand & Surface Palette — Silk Road Turquoise & Warm Sandstone
+$color-primary: #0e7c7b;
+$color-primary-dark: #095958;
+$color-primary-light: #e6f4f4;
+$color-accent: #d97724;
+$color-accent-dark: #b65f17;
+$color-accent-light: #fdf1e6;
+$color-ink: #172336;
+$color-ink-secondary: #4a5a70;
+$color-ink-muted: #6c7c92;
+$color-bg-page: #f6f4ef;
+$color-bg-surface: #fff;
+$color-bg-subtle: #eff2f5;
+$color-border: #dce2e9;
+$color-border-strong: #c5d0dc;
+$color-success: #1b8a5a;
+$color-success-bg: #e7f6ef;
+$color-warning: #c87b0a;
+$color-warning-bg: #fef5e3;
+$color-danger: #c93b3b;
+$color-danger-bg: #fdecec;
+
+// Typography
+$font-sans: "Plus Jakarta Sans", -apple-system, "Segoe UI", "Roboto", sans-serif;
+$font-display: "Playfair Display", "Georgia", "Times New Roman", serif;
+
+// Layout Dimensions
+$slider-height-desktop: 176px;
+$slider-height-mobile: 132px;
+$navbar-height: 54px;
+$sidebar-width: 224px;
+$breadcrumbs-height: 40px;
+$footer-height: 40px;
+
+// Radii & Shadows
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$radius-pill: 999px;
+$shadow-sm: 0 1px 3px rgb(23 35 54 / 8%);
+$shadow-md: 0 6px 18px rgb(23 35 54 / 10%);
+$shadow-lg: 0 16px 40px rgb(23 35 54 / 20%);
+
+// Spacing Scale
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+
+// Z-index layers
+$z-header: 30;
+$z-submenu: 60;
+$z-toast: 90;
+$z-modal: 100;
+
+// Breakpoints
+$bp-tablet: 1024px;
+$bp-mobile: 768px;
+$bp-small: 480px;

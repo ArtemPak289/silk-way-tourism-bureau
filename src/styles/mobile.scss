@@ -1,0 +1,213 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+// Tablet breakpoint (<= 1024px)
+@include respond-max($bp-tablet) {
+  .side-menu {
+    display: none;
+  }
+
+  .bureau-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guides-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filter-panel {
+    &__row {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .global-search {
+    &__input {
+      width: 136px;
+    }
+  }
+}
+
+// Mobile breakpoint (<= 768px)
+@include respond-max($bp-mobile) {
+  .hero-slider {
+    height: $slider-height-mobile;
+
+    &__overlay {
+      padding: $space-3 48px;
+    }
+
+    &__title {
+      font-size: 1.15rem;
+    }
+
+    &__subtitle {
+      font-size: 0.78rem;
+      margin-bottom: $space-2;
+    }
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+    padding: $space-2 $space-3;
+    gap: $space-2;
+
+    &__toggle {
+      display: flex;
+      margin-left: auto;
+    }
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    order: 3;
+    padding-top: $space-2;
+    border-top: 1px solid rgb(255 255 255 / 14%);
+
+    &--open {
+      display: block;
+    }
+
+    &__list {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 4px;
+    }
+
+    &__item {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 0;
+
+      &:not(:last-child)::after {
+        display: none;
+      }
+    }
+
+    &__link {
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    &__submenu {
+      position: static;
+      display: none;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: none;
+      margin: 4px 0 4px $space-3;
+      min-width: 0;
+      box-shadow: none;
+      background-color: rgb(255 255 255 / 8%);
+      border-color: rgb(255 255 255 / 14%);
+    }
+
+    &__item--open .main-nav__submenu {
+      display: block;
+    }
+
+    &__submenu-link {
+      color: rgb(255 255 255 / 88%);
+
+      &:hover {
+        background-color: rgb(255 255 255 / 14%);
+        color: #fff;
+      }
+    }
+  }
+
+  .global-search {
+    width: 100%;
+    order: 4;
+
+    &__input {
+      flex: 1 1 auto;
+      width: auto;
+    }
+  }
+
+  .breadcrumbs {
+    padding: $space-2 $space-3;
+
+    &__status {
+      display: none;
+    }
+  }
+
+  .content-block {
+    padding: $space-4 $space-3 $space-6;
+  }
+
+  .schedule-row {
+    grid-template-columns: 1fr;
+    gap: $space-2;
+  }
+
+  .site-footer {
+    &__inner {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      padding: $space-2 $space-3;
+    }
+
+    &__links {
+      gap: $space-3;
+      flex-wrap: wrap;
+    }
+  }
+
+  .tour-detail {
+    &__meta-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+// Compact phones (<= 480px) — Zero horizontal scroll guarantee
+@include respond-max($bp-small) {
+  .highlights-grid,
+  .guides-grid,
+  .filter-panel__row,
+  .form-stack__row,
+  .tour-card__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .tours-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card {
+    width: 100%;
+
+    &__frame {
+      width: min(300px, calc(100vw - 56px));
+      height: min(300px, calc(100vw - 56px));
+    }
+  }
+
+  .calendar-day {
+    min-height: 60px;
+    padding: 4px;
+
+    &__event {
+      font-size: 0.62rem;
+      padding: 1px 3px;
+    }
+  }
+}
