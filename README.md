@@ -98,3 +98,4 @@ The static bundle is generated in `dist/` with relative asset paths (`base: './'
 - Originally built as a frontend course project and refactored into a standalone strict TypeScript + Vite portfolio application.
 - All data is mocked locally via JSON files in `public/data/`, and user reservations/gallery preferences persist in browser `localStorage`.
 - Contact inquiry submission is simulated client-side with validation and toast feedback (no backend mail service).
+# silk-way-tourism-bureau
