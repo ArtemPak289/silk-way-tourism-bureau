@@ -1,0 +1,412 @@
+@use "./variables" as *;
+
+.site-header,
+.nav-bar,
+.site-footer {
+  background: #103735;
+}
+
+.nav-bar {
+  min-height: 76px;
+  padding: 12px 4%;
+  gap: 12px;
+}
+
+.brand-logo__mark {
+  background: #f3c47c;
+  color: #103735;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  font-size: 24px;
+}
+
+.brand-logo__title {
+  font:
+    normal 24px Georgia,
+    serif;
+  letter-spacing: -0.04em;
+}
+
+.brand-logo__subtitle {
+  font-size: 9px;
+  letter-spacing: 0.19em;
+}
+
+.main-nav__item {
+  padding: 0 3px;
+}
+
+.main-nav__item::after {
+  display: none;
+}
+
+.main-nav__link {
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 22px;
+  padding: 10px 14px;
+}
+
+.main-nav__link--active {
+  background: #ffffff1a;
+  color: #ffdfac;
+}
+
+.main-nav__badge,
+.global-search__btn {
+  background: #f3c47c;
+  color: #103735;
+}
+
+.global-search__btn,
+.global-search__input {
+  border-radius: 24px;
+  height: 38px;
+}
+
+.global-search__input {
+  padding-left: 14px;
+}
+
+.app-shell[data-route="about"] {
+  overflow: hidden auto;
+
+  .side-menu,
+  .breadcrumbs {
+    display: none;
+  }
+
+  .app-workspace,
+  .main-area,
+  .content-block {
+    flex: none;
+    overflow: visible;
+    width: 100%;
+  }
+
+  .content-block {
+    padding: 40px clamp(20px, 5vw, 88px) 64px;
+  }
+
+  .page-section {
+    gap: 60px;
+  }
+
+  .page-section__header {
+    margin-bottom: 24px;
+    align-items: center;
+  }
+}
+
+.app-shell:not([data-route="about"]) .hero-slider {
+  display: none;
+}
+
+.hero-slider {
+  height: clamp(420px, 52vh, 640px);
+}
+
+.hero-slider__overlay {
+  padding: 0 max(6vw, calc(50vw - 660px));
+  background: linear-gradient(90deg, #031d20cc 0%, #04202480 52%, #031d200d);
+}
+
+.hero-slider__content {
+  max-width: min(650px, 70%);
+}
+
+.hero-slider__kicker {
+  display: block;
+  color: #ffdca4;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.hero-slider__title {
+  font:
+    normal clamp(50px, 5.4vw, 78px) / 1.02 Georgia,
+    serif;
+  letter-spacing: -0.046em;
+  margin: 18px 0 12px;
+  text-wrap: balance;
+}
+
+.hero-slider__subtitle {
+  font-size: 16px;
+  margin-bottom: 26px;
+}
+
+.hero-slider__cta {
+  background: #ffda9d;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 32px;
+  color: #103735;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.hero-slider__cta::after {
+  content: "→";
+  margin-left: 10px;
+}
+
+.hero-slider__cta:hover {
+  background: #ffebc9;
+  color: #103735;
+}
+
+.hero-slider__control {
+  top: auto;
+  transform: none;
+  bottom: 30px;
+  width: 46px;
+  height: 46px;
+  background: #10373570;
+  backdrop-filter: blur(8px);
+  font-size: 16px;
+}
+
+.hero-slider__control--next {
+  right: 6%;
+}
+
+.hero-slider__control--prev {
+  left: auto;
+  right: calc(6% + 54px);
+}
+
+.hero-slider__dots {
+  right: calc(6% + 130px);
+  bottom: 48px;
+}
+
+.hero-slider__dot--active {
+  background: #ffda9d;
+  border-color: #ffda9d;
+}
+
+.page-section__title,
+.bureau-hero__title {
+  font:
+    normal clamp(32px, 3.5vw, 50px) / 1.1 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  color: #123d39;
+  margin-bottom: 8px;
+}
+
+.page-section__header {
+  margin-bottom: 12px;
+}
+
+.btn {
+  border-radius: 26px;
+  padding: 10px 16px;
+}
+
+.btn--outline {
+  border-color: #b3c3bd;
+  color: #123d39;
+}
+
+.tours-grid {
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+}
+
+.tour-card {
+  border-radius: 20px;
+  border-color: #e6e2dc;
+  box-shadow: 0 6px 20px #123d3908;
+}
+
+.tour-card__title {
+  font:
+    normal 25px / 1.14 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+
+.tour-card__media {
+  height: 220px;
+}
+
+.tour-card__body {
+  padding: 20px;
+}
+
+.tour-card__badges {
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  justify-content: space-between;
+}
+
+.tour-card__img {
+  transition: transform 0.45s;
+}
+
+.tour-card:hover .tour-card__img {
+  transform: scale(1.04);
+}
+
+.bureau-hero {
+  background: #e5eee8;
+  padding: clamp(22px, 4vw, 56px);
+  border: 0;
+  border-radius: 24px;
+}
+
+.stats-grid__card,
+.guides-grid__card,
+.highlights-grid__card,
+.filter-panel,
+.modal__dialog {
+  border-radius: 18px;
+}
+
+@media (width >= 769px) and (width <= 1100px) {
+  .nav-bar {
+    padding-inline: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .main-nav__link {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .global-search {
+    margin-left: auto;
+  }
+}
+
+@media (width <= 768px) {
+  .nav-bar {
+    padding: 12px 18px;
+    gap: 10px;
+  }
+
+  .main-nav__list {
+    align-items: stretch;
+  }
+
+  .main-nav__link {
+    padding: 9px;
+  }
+
+  .main-nav--open {
+    max-height: 42dvh;
+    overflow: auto;
+  }
+
+  .hero-slider {
+    height: 460px;
+  }
+
+  .hero-slider__overlay {
+    padding: 32px 22px 78px;
+    background: linear-gradient(10deg, #001c21e6, #001c2133);
+  }
+
+  .hero-slider__kicker {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+  }
+
+  .hero-slider__title {
+    font-size: clamp(37px, 10vw, 54px);
+  }
+
+  .hero-slider__subtitle {
+    font-size: 15px;
+  }
+
+  .hero-slider__content {
+    max-width: 100%;
+  }
+
+  .hero-slider__dots {
+    left: 24px;
+    right: auto;
+    bottom: 40px;
+  }
+
+  .hero-slider__control {
+    bottom: 22px;
+  }
+
+  .app-shell[data-route="about"] .content-block {
+    padding: 28px 18px 40px;
+  }
+
+  .app-shell[data-route="about"] .page-section {
+    gap: 32px;
+  }
+
+  .app-shell[data-route="about"] .page-section__header {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .site-footer__links {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slider__slide,
+  .tour-card,
+  .tour-card__img {
+    transition: none;
+  }
+}
+
+.calendar-layout > *,
+.calendar-day {
+  min-width: 0;
+}
+
+.calendar-panel__grid,
+.calendar-panel__weekdays {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.calendar-panel__nav, .booking-item__actions {
+  flex-wrap: wrap;
+}
+
+.booking-item {
+  overflow-wrap: anywhere;
+}
+
+@media (width <= 540px) {
+  .calendar-panel, .bookings-sidebar {
+    padding: 12px;
+  }
+
+  .calendar-panel__nav .btn, .booking-item__actions .btn {
+    padding: 8px 10px;
+  }
+
+  .calendar-day {
+    padding: 4px;
+    align-items: center;
+    min-height: 42px;
+  }
+
+  .calendar-day__event {
+    color: transparent;
+    background-color: #dc832e;
+    width: 6px;
+    height: 6px;
+    padding: 0;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}

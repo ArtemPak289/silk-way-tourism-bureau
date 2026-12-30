@@ -70,6 +70,17 @@ export function renderAboutView(
 
   container.innerHTML = `
     <div class="page-section">
+      <section aria-label="Featured excursions">
+        <div class="page-section__header">
+          <div>
+            <h2 class="page-section__title">Featured journeys</h2>
+            <p class="page-section__subtitle">Small-group departures with local guides.</p>
+          </div>
+          <a href="#tours" class="btn btn--outline btn--sm">Explore all ${state.tours.length} tours &rarr;</a>
+        </div>
+        <div class="tours-grid" id="about-featured-tours">${featuredHtml}</div>
+      </section>
+
       <section class="bureau-hero" aria-label="About Silk Way Tourism Bureau">
         <div>
           <span class="bureau-hero__eyebrow">Est. ${escapeHtml(bureau.foundedYear)} &middot; License ${escapeHtml(bureau.licenseNumber)}</span>
@@ -95,17 +106,6 @@ export function renderAboutView(
           </div>
         </div>
         <div class="highlights-grid">${highlightsHtml}</div>
-      </section>
-
-      <section aria-label="Next upcoming excursions">
-        <div class="page-section__header">
-          <div>
-            <h2 class="page-section__title">Next Departures</h2>
-            <p class="page-section__subtitle">Live seat counts updated instantaneously as guests register.</p>
-          </div>
-          <a href="#tours" class="btn btn--outline btn--sm">See All ${state.tours.length} Tours &rarr;</a>
-        </div>
-        <div class="tours-grid" id="about-featured-tours">${featuredHtml}</div>
       </section>
 
       <section aria-label="Meet our guides">

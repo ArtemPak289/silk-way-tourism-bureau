@@ -150,6 +150,19 @@ describe('store service', () => {
     expect(store.getState().selectedOfficeId).toBe('office-2');
   });
 
+  test('a corrupt record cannot hide valid bookings or inflate available seats', () => {
+    const valid = { bookingId: 'A', tourId: 't1', seats: 1, fullName: 'Sam', email: 's@example.org', phone: '1234' };
+    const store = createStore(createMemoryStorage({
+      [STORAGE_KEY]: JSON.stringify({
+        registrations: [null, { ...valid, seats: -5 }, valid, valid, { ...valid, bookingId: 'B', seats: 500 }],
+        galleryFitMode: 'invalid',
+      }),
+    }));
+    store.setData(FIXTURE_DATA);
+    expect(store.getState().registrations).toEqual([valid]);
+    expect(store.getState().galleryState.fitMode).toBe('cover');
+  });
+
   test('setData restores persisted state and recovers from corrupt JSON', () => {
     const validStorage = createMemoryStorage({
       [STORAGE_KEY]: JSON.stringify({

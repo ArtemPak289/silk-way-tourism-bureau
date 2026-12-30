@@ -13,25 +13,6 @@
   <div class="app-shell">
     <!-- Stationary Top Block: Hero Image Slider + Main Navigation Menu -->
     <header class="site-header" id="site-header">
-      <section class="hero-slider" id="hero-slider" aria-label="Featured Destinations Slider">
-        <div class="hero-slider__viewport" id="slider-track">
-          <div class="hero-slider__placeholder">Loading featured destinations...</div>
-        </div>
-        <button
-          type="button"
-          class="hero-slider__control hero-slider__control--prev"
-          id="slider-prev"
-          aria-label="Previous slide"
-        >&#10094;</button>
-        <button
-          type="button"
-          class="hero-slider__control hero-slider__control--next"
-          id="slider-next"
-          aria-label="Next slide"
-        >&#10095;</button>
-        <div class="hero-slider__dots" id="slider-dots" role="tablist" aria-label="Slide pagination"></div>
-      </section>
-
       <div class="nav-bar">
         <div class="nav-bar__brand">
           <a href="#about" class="brand-logo" aria-label="Silk Way Tourism Bureau Home">
@@ -59,7 +40,7 @@
         <nav class="main-nav" id="main-nav" aria-label="Main navigation">
           <ul class="main-nav__list">
             <li class="main-nav__item">
-              <a href="#about" class="main-nav__link" data-route="about">About Bureau</a>
+              <a href="#about" class="main-nav__link" data-route="about">About</a>
             </li>
             <li class="main-nav__item main-nav__item--has-submenu">
               <a
@@ -70,7 +51,7 @@
                 aria-expanded="false"
                 id="submenu-trigger"
               >
-                Excursions &amp; Events
+                Journeys
                 <span class="main-nav__caret" aria-hidden="true">&#9662;</span>
               </a>
               <ul class="main-nav__submenu" id="main-submenu" aria-label="Excursions and Events submenu">
@@ -124,6 +105,25 @@
           <button type="submit" class="global-search__btn" aria-label="Run search">Go</button>
         </form>
       </div>
+      <section class="hero-slider" id="hero-slider" aria-label="Featured Destinations Slider">
+        <div class="hero-slider__viewport" id="slider-track">
+          <div class="hero-slider__placeholder">Loading featured destinations...</div>
+        </div>
+        <button
+          type="button"
+          class="hero-slider__control hero-slider__control--prev"
+          id="slider-prev"
+          aria-label="Previous slide"
+        >&#10094;</button>
+        <button
+          type="button"
+          class="hero-slider__control hero-slider__control--next"
+          id="slider-next"
+          aria-label="Next slide"
+        >&#10095;</button>
+        <div class="hero-slider__dots" id="slider-dots" role="tablist" aria-label="Slide pagination"></div>
+      </section>
+
     </header>
 
     <!-- Middle Workspace: Stationary Left Sidebar + Main Area (Stationary Breadcrumbs + Scrollable Content Block) -->
@@ -145,7 +145,7 @@
               <a href="#calendar" class="side-menu__link" data-side-route="calendar">Registered Calendar</a>
             </li>
             <li class="side-menu__item">
-              <a href="#gallery" class="side-menu__link" data-side-route="gallery">300&times;300 Gallery</a>
+              <a href="#gallery" class="side-menu__link" data-side-route="gallery">Photo Gallery</a>
             </li>
             <li class="side-menu__item">
               <a href="#contacts" class="side-menu__link" data-side-route="contacts">Office Map &amp; Contacts</a>

@@ -51,7 +51,7 @@ export interface AppInstance {
 
 export function createApp({
   dataLoader = loadAllAppData,
-  storage = globalThis.localStorage,
+  storage,
   win = window,
 }: CreateAppOptions = {}): AppInstance {
   const errorRegion = document.getElementById('error-region');
@@ -106,6 +106,16 @@ export function createApp({
     }
 
     const { route, params } = currentRouteState;
+    const shell = contentEl.closest<HTMLElement>('.app-shell');
+    if (shell && shell.dataset.route !== route) {
+      shell.dataset.route = route;
+      shell.scrollTop = 0;
+      if (route === 'about') {
+        slider?.startAutoplay();
+      } else {
+        slider?.stopAutoplay();
+      }
+    }
     const totalRegistrations = state.registrations.length;
     const statusText = `${state.tours.length} excursions · ${totalRegistrations} booking(s)`;
 
@@ -206,7 +216,7 @@ export function createApp({
       store.setData(payload);
 
       if (slider) {
-        slider.stopAutoplay();
+        slider.destroy();
       }
       slider = new HeroSlider(
         {
@@ -219,6 +229,9 @@ export function createApp({
         payload.bureau.slides || [],
       );
       slider.mount();
+      if (currentRouteState.route !== 'about') {
+        slider.stopAutoplay();
+      }
 
       currentRouteState = parseHash(win.location.hash);
       const notified = applyRouteParamsToState(currentRouteState.route, currentRouteState.params);
