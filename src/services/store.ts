@@ -72,7 +72,39 @@ function writePersistedState(storage: StorageLike, payload: PersistedPayload): b
   }
 }
 
-export function createStore(storage: StorageLike = globalThis.localStorage): Store {
+function browserStorage(): StorageLike {
+  try {
+    return globalThis.localStorage;
+  } catch {
+    return null;
+  }
+}
+
+function restoreBookings(entries: unknown[], tours: Record<string, Tour>): Registration[] {
+  const seen = new Set<string>();
+  const used = new Map<string, number>();
+  return entries.filter((entry): entry is Registration => {
+    if (!entry || typeof entry !== 'object') {
+      return false;
+    }
+    const { bookingId, tourId, seats, fullName, phone, email } = entry as Partial<Registration>;
+    if (typeof tourId !== 'string' || !Object.prototype.hasOwnProperty.call(tours, tourId)
+      || typeof bookingId !== 'string' || !bookingId.trim() || seen.has(bookingId)
+      || typeof seats !== 'number' || !Number.isSafeInteger(seats) || seats < 1
+      || ![fullName, phone, email].every(value => typeof value === 'string')) {
+      return false;
+    }
+    const taken = used.get(tourId) ?? 0;
+    if (seats > getSeatMetrics(tours[tourId], taken).freeSeats) {
+      return false;
+    }
+    used.set(tourId, taken + seats);
+    seen.add(bookingId);
+    return true;
+  });
+}
+
+export function createStore(storage: StorageLike = browserStorage()): Store {
   const listeners = new Set<StoreListener>();
 
   const state: AppState = {
@@ -92,11 +124,7 @@ export function createStore(storage: StorageLike = globalThis.localStorage): Sto
       category: 'all',
       search: '',
     },
-    calendarState: {
-      year: 2026,
-      month: 11,
-      selectedDate: null,
-    },
+    calendarState: getInitialCalendarMonth(),
     selectedOfficeId: null,
     loaded: false,
   };
@@ -133,19 +161,17 @@ export function createStore(storage: StorageLike = globalThis.localStorage): Sto
       state.gallery = Array.isArray(gallery) ? gallery : [];
 
       const persisted = readPersistedState(storage);
-      if (persisted && Array.isArray(persisted.registrations)) {
-        state.registrations = persisted.registrations.filter((item) => Boolean(state.toursById[item.tourId]));
-      } else if (bureau && Array.isArray(bureau.defaultRegistrations)) {
-        state.registrations = bureau.defaultRegistrations.filter((item) => Boolean(state.toursById[item.tourId]));
-      } else {
-        state.registrations = [];
-      }
+      const bookings = Array.isArray(persisted?.registrations)
+        ? persisted.registrations : bureau?.defaultRegistrations;
+      state.registrations = restoreBookings(Array.isArray(bookings) ? bookings : [], state.toursById);
 
-      if (persisted?.galleryFitMode) {
-        state.galleryState.fitMode = persisted.galleryFitMode;
+      const fit = persisted?.galleryFitMode;
+      const position = persisted?.galleryPosition;
+      if (fit && ['cover', 'contain', 'fill', 'scale-down'].includes(fit)) {
+        state.galleryState.fitMode = fit;
       }
-      if (persisted?.galleryPosition) {
-        state.galleryState.objectPosition = persisted.galleryPosition;
+      if (position && ['top', 'center', 'bottom'].includes(position)) {
+        state.galleryState.objectPosition = position;
       }
 
       state.calendarState = getInitialCalendarMonth(state.registrations, state.toursById);

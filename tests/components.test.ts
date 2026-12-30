@@ -63,7 +63,13 @@ describe('UI components', () => {
     vi.advanceTimersByTime(1000);
     expect(slider.currentIndex).toBe(0);
 
-    slider.stopAutoplay();
+    expect(document.querySelector('[data-slide-index="1"]')?.hasAttribute('inert')).toBe(true);
+    document.getElementById('slider-prev')?.focus();
+    vi.advanceTimersByTime(1500);
+    expect(slider.currentIndex).toBe(0);
+    slider.destroy();
+    document.getElementById('slider-next')?.click();
+    expect(slider.currentIndex).toBe(0);
     vi.useRealTimers();
   });
 

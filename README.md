@@ -5,7 +5,7 @@ A pure frontend web application built with **Vanilla TypeScript**, **SCSS**, and
 ## Features
 
 - **Framework-free SPA architecture** — hash-based client routing (`#about`, `#tours`, `#schedule`, `#calendar`, `#gallery`, `#contacts`) with query parameters and dynamic breadcrumbs.
-- **Featured destinations hero slider** — autoplay carousel with manual prev/next controls, pagination dots, and pause-on-hover.
+- **Featured destinations hero slider** — a full-width home carousel with keyboard controls and pagination. It pauses on hover or focus and disables autoplay for reduced motion.
 - **Excursions & events catalog** — real-time search, multi-criteria filtering (category, format, seat availability, max price), sorting (date, price, free seats, rating, title), and client-side pagination (up to 10 items per page).
 - **Live seat tracking & booking** — interactive registration modal with validation, instant seat availability updates, booking cancellation, and `localStorage` persistence.
 - **Timetable schedule view** — chronological departure list grouped by date with quick itinerary inspection and booking actions.
@@ -13,6 +13,10 @@ A pure frontend web application built with **Vanilla TypeScript**, **SCSS**, and
 - **300 × 300 px photo gallery** — uniform thumbnails with switchable `object-fit` modes (`cover`, `contain`, `fill`, `scale-down`), crop anchor selector, category/search filtering, and accessible keyboard lightbox.
 - **Contacts & office map** — switchable bureau locations with embedded OpenStreetMap iframes and a validated inquiry form.
 - **Centralized error handling & accessibility** — typed API client with timeout and retry support, dismissible/retryable error banners, toast notifications, semantic landmarks, and keyboard-accessible modals.
+
+### Demo data
+
+Departures and example reservations come from the local JSON fixtures. New registrations are saved in this browser and do not reach a tour operator. When browser storage is blocked, reservations last for the current session. The store ignores invalid records, duplicate booking IDs and reservations exceeding capacity.
 
 ## Tech Stack
 
